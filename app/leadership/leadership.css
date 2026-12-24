@@ -62,8 +62,10 @@
   font-family: Georgia, 'Times New Roman', serif; font-style: italic;
   font-size: 19px; color: var(--dark);
 }
-.leader-sign-role { font-size: 13px; font-weight: 600; color: var(--accent); margin-top: 4px; }
-.leader-sign-company { font-size: 12px; color: var(--muted); margin-top: 1px; }
+.leader-sign-credentials { font-size: 14px; font-weight: 500; color: var(--muted); letter-spacing: 0.06em; margin-top: 6px; }
+.leader-sign-credentials + .leader-sign-role { margin-top: 14px; }
+.leader-sign-role { font-size: 15px; font-weight: 600; color: var(--accent); margin-top: 4px; }
+.leader-sign-company { font-size: 14px; color: var(--muted); margin-top: 1px; }
 
 /* Portrait — identical in both blocks */
 .leader-visual { display: flex; align-items: center; justify-content: center; }

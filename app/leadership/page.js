@@ -25,6 +25,7 @@ const LEADERS = [
       { icon: 'award', title: 'Excellence', desc: 'Committed to quality in everything we do.' },
     ],
     name: 'Krishna Chaitanya GVNS',
+    credentials: 'M.Pharm, Ph.D.',
     role: 'Managing Director',
     company: 'Suviro Pharmalife Private Limited',
     photo: '/md.jpeg',
@@ -72,6 +73,7 @@ export default function Leadership() {
 
                 <div className="leader-signature">
                   <div className="leader-sign-name">{L.name}</div>
+                  {L.credentials && <div className="leader-sign-credentials">{L.credentials}</div>}
                   <div className="leader-sign-role">{L.role}</div>
                   <div className="leader-sign-company">{L.company}</div>
                 </div>
