@@ -2,7 +2,7 @@ import './leadership.css'
 
 export const metadata = {
   title: 'Leadership — Suviro Pharmalife',
-  description: 'Messages from the leadership of Suviro Pharmalife — Dr. Rohith Reddy, Founder & Chairman, and Krishna Chaitanya GVNS, Managing Director — on trust, purpose, and quality healthcare.',
+  description: 'A message from Krishna Chaitanya GVNS, Managing Director of Suviro Pharmalife, on trust, purpose, and quality healthcare.',
 }
 
 function PillarIcon({ name }) {
@@ -13,22 +13,6 @@ function PillarIcon({ name }) {
 }
 
 const LEADERS = [
-  {
-    key: 'chairman',
-    eyebrow: 'Message from the Founder & Chairman',
-    headlineA: 'Progress rooted in',
-    headlineAccent: 'trust.',
-    intro: 'At Suviro Pharmalife, we believe that meaningful progress in healthcare begins with trust, responsibility, and an unwavering commitment to quality — building an organization distinguished by the integrity with which we build every relationship.',
-    pillars: [
-      { icon: 'shield', title: 'Responsibility', desc: 'A duty of care to those who trust us.' },
-      { icon: 'handshake', title: 'Scientific Thinking', desc: 'Decisions grounded in evidence and rigor.' },
-      { icon: 'award', title: 'Enduring Growth', desc: 'Built on relationships, not just milestones.' },
-    ],
-    name: 'Dr. Rohith Reddy',
-    role: 'Founder & Chairman',
-    company: 'Suviro Pharmalife Pvt. Ltd.',
-    photo: '/founder.jpeg',
-  },
   {
     key: 'md',
     eyebrow: 'Message from the Managing Director',
